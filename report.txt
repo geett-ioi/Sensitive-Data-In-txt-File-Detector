@@ -1,0 +1,36 @@
+SENSITIVE DATA EXPOSURE REPORT
+============================================================
+Generated: 2026-06-22T20:08:01
+Source file: C:\Users\ggeet\Desktop\GEETT_PROJECTS\Sensitive Data Exposure Detector\sample_risk.txt
+Total findings: 11
+Total risk score: 40
+Risk level: HIGH
+
+Category breakdown:
+- Phone Number: 2
+- Bearer Token: 2
+- Email Address: 1
+- Password Assignment: 1
+- API Key / Secret Key: 1
+- Credit Card-like Number: 1
+- JWT Token: 1
+- URL: 1
+- Possible SSN / ID Number: 1
+
+Top findings:
+- Line 3 | Email Address | Score 2 | Match: john.doe@example.com
+- Line 5 | Phone Number | Score 3 | Match: 971 50 123 4567
+- Line 7 | Password Assignment | Score 4 | Match: password = Summer2026!123
+- Line 9 | API Key / Secret Key | Score 5 | Match: API_KEY = 9a7f3d2c8b1e4f6a7c9d
+- Line 11 | Phone Number | Score 3 | Match: 4111 1111 1111
+- Line 11 | Credit Card-like Number | Score 5 | Match: 4111 1111 1111 1111
+- Line 13 | JWT Token | Score 5 | Match: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake.payload.value
+- Line 15 | URL | Score 1 | Match: https://example.com/login
+- Line 17 | Possible SSN / ID Number | Score 4 | Match: 123-45-6789
+- Line 19 | Bearer Token | Score 4 | Match: Bearer token
+
+Suggested next steps:
+- Remove exposed secrets from the file.
+- Replace real values with placeholders.
+- Store secrets in a secure vault or environment variables.
+- Review who has access to the data.

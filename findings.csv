@@ -1,0 +1,12 @@
+line_number,category,match,score,line
+3,Email Address,john.doe@example.com,2,Please contact me at john.doe@example.com for the report.
+5,Phone Number,971 50 123 4567,3,My backup phone number is +971 50 123 4567.
+7,Password Assignment,password = Summer2026!123,4,Database password = Summer2026!123
+9,API Key / Secret Key,API_KEY = 9a7f3d2c8b1e4f6a7c9d,5,API_KEY = 9a7f3d2c8b1e4f6a7c9d
+11,Phone Number,4111 1111 1111,3,Here is a sample credit card-like number: 4111 1111 1111 1111
+11,Credit Card-like Number,4111 1111 1111 1111,5,Here is a sample credit card-like number: 4111 1111 1111 1111
+13,JWT Token,eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake.payload.value,5,Temporary token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake.payload.value
+15,URL,https://example.com/login,1,Website link: https://example.com/login
+17,Possible SSN / ID Number,123-45-6789,4,Sensitive note: SSN 123-45-6789 should not be shared.
+19,Bearer Token,Bearer token,4,Bearer token: Bearer abcdef1234567890XYZ
+19,Bearer Token,Bearer abcdef1234567890XYZ,4,Bearer token: Bearer abcdef1234567890XYZ
