@@ -1,0 +1,19 @@
+Hello team,
+
+Please contact me at john.doe@example.com for the report.
+
+My backup phone number is +971 50 123 4567.
+
+Database password = Summer2026!123
+
+API_KEY = 9a7f3d2c8b1e4f6a7c9d
+
+Here is a sample credit card-like number: 4111 1111 1111 1111
+
+Temporary token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake.payload.value
+
+Website link: https://example.com/login
+
+Sensitive note: SSN 123-45-6789 should not be shared.
+
+Bearer token: Bearer abcdef1234567890XYZ

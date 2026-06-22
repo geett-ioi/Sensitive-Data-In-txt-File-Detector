@@ -1,0 +1,15 @@
+Hello everyone!
+
+This is a test file for learning Python.
+
+I am studying cybersecurity and digital forensics.
+My favorite programming language is Python.
+
+Today I learned about:
+- Regular expressions
+- File handling
+- GUI apps with Tkinter
+
+I am excited to keep learning!
+
+Thank you for reading this.
