@@ -47,11 +47,3 @@ This project helped me learn:
 ## Important note
 
 This is a learning project, not a production security scanner. Real tools are more advanced and usually use better detection logic, better false-positive handling, and more secure secret management.
-
-## Possible improvements
-
-- Add folder scanning.
-- Add CSV/JSON input support.
-- Add redaction.
-- Build a simple GUI.
-- Add a threshold for high-risk alerts.
